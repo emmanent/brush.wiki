@@ -1,0 +1,1 @@
+Welcome to the wiki! The purpose of this wiki is not to serve as an introduction to the game as an experience, but to detail the inner workings of how the game is structured and programmed. By having this wiki around, we hope future developers that wish to use this codebase will have an easy time navigating. 
